@@ -1,5 +1,5 @@
 # Real World
-### Procedural real-world (re)generation. A living world simulation.
+### A procedural real-world (re)generation. A living world simulation.
 
 **Real World** is an ambitious open-world life simulation being developed with Unreal Engine 5.8, Cesium for Unreal, C++ and custom procedural generation systems.
 
