@@ -1,8 +1,7 @@
-# LIVING WORLD
-
+# Real World
 ### Procedural real-world (re)generation. A living world simulation.
 
-**Living World** is an ambitious open-world life simulation being developed with Unreal Engine 5.8, Cesium for Unreal, C++, Blueprints and custom procedural generation systems.
+**Real World** is an ambitious open-world life simulation being developed with Unreal Engine 5.8, Cesium for Unreal, C++ and custom procedural generation systems.
 
 The idea is simple to describe, but ambitious to build:
 
@@ -97,7 +96,7 @@ These are ambitions for the simulation to produce through schedules, destination
 
 ## Real-world weather and conditions
 
-Living World is intended to connect the environment to real-world conditions.
+Real World is intended to connect the environment to real-world conditions.
 
 Local real-world weather is intended to update every **15 minutes**. Weather can influence the appearance of the environment as well as the behaviour and choices of people within it.
 
@@ -148,17 +147,15 @@ The project is being developed progressively. Some underlying procedural systems
 
 ## Project repositories
 
-This public repository is for the **Living World project introduction, documentation, planning and selected progress updates**.
+This public repository is for the **Real World project introduction, documentation, planning and selected progress updates**.
 
 The Unreal Engine project and its source files are maintained separately in a private GitHub repository. The public repository does not contain the private game project or its large assets.
-
-The working Unreal project and module retain the name `Walsall_Game`. **Living World** is the public-facing project identity; the underlying project was not renamed as part of the GitHub setup.
 
 ---
 
 ## Public development and reuse
 
-Living World is developed in public, but this repository is **not currently open source**. Public visibility does not grant permission to reuse, copy, modify, redistribute or commercially exploit project materials unless an explicit licence or written permission says otherwise.
+Real World is developed in public, but this repository is **not currently open source**. Public visibility does not grant permission to reuse, copy, modify, redistribute or commercially exploit project materials unless an explicit licence or written permission says otherwise.
 
 Third-party software, datasets, imagery, plugins and assets remain subject to their own licences and terms. See [LICENSE](LICENSE) and [LICENSING.md](LICENSING.md).
 
